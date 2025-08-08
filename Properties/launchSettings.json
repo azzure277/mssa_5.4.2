@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "mssa_5.4.2": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
